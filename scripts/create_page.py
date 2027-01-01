@@ -6,8 +6,6 @@
 
 
 import plotly.graph_objects as go
-from plotly.colors import qualitative
-from collections import Counter
 import pyxatu
 import pandas as pd
 from datetime import timedelta
